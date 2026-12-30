@@ -1,0 +1,4 @@
+Hello World
+stage verified in 2.983 seconds
+current verified in 1.961 seconds
+Local promotion verified. Temporary candidate removed on exit.

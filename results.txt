@@ -1,0 +1,9 @@
+Expected and charged 0
+Expected and charged 180
+Expected and charged 420
+Expected and charged 700
+Expected and charged 240
+Rejected invalid trip
+Rejected invalid trip
+Rejected invalid trip
+Rejected invalid trip
